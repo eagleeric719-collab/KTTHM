@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    
+  </h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know the Time Harvesters Ministry | Redemption & Harvest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark: #0a0a0a;
+            --glass: rgba(255, 255, 255, 0.05);
+            --text: #e0e0e0;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background-color: var(--dark); 
+            color: var(--text); 
+            font-family: 'Inter', sans-serif; 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .logo { font-family: 'Cinzel', serif; color: var(--gold); }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed; width: 100%; padding: 20px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; transition: 0.5s; background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+        }
+        nav.sticky { background: rgba(10, 10, 10, 0.95); border-bottom: 1px solid var(--gold); padding: 15px 5%; }
+        .logo { font-size: 1.2rem; font-weight: bold; text-decoration: none; letter-spacing: 2px; }
+        .nav-links { display: flex; list-style: none; gap: 20px; }
+        .nav-links a { color: white; text-decoration: none; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
+        .nav-links a:hover { color: var(--gold); }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1510590337019-5ef8d3d32116?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+        .hero h1 { font-size: clamp(2rem, 8vw, 4.5rem); margin-bottom: 1rem; }
+        .hero p { font-style: italic; color: var(--gold); letter-spacing: 4px; margin-bottom: 2rem; }
+
+        /* --- Daily Devotional (Unique Feature) --- */
+        .devotional-bar {
+            background: var(--gold); color: black; padding: 15px; text-align: center; font-weight: 600;
+        }
+
+        /* --- Sections General --- */
+        section { padding: 80px 10%; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+              { border: 1px solid var(--gold); position: relative; }
+                { width: 100%; display: block; filter: grayscale(30%); transition: 0.5s; }
+             v { filter: grayscale(0%); }
+
+        /* --- Cards --- */
+        .program-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 40px; }
+        .card { 
+            background: var(--glass); padding: 30px; border-radius: 5px; border-left: 3px solid var(--gold);
+            transition: var(--transition);
+        }
+        .card:hover { transform: translateY(-10px); background: rgba(212, 175, 55, 0.1); }
+        .card i { font-size: 2rem; color: var(--gold); margin-bottom: 15px; }
+
+        /* --- Giving Section --- */
+        .giving { text-align: center; background: #111; border-radius: 20px; padding: 50px; }
+        .btn { 
+            padding: 12px 35px; background: var(--gold); color: black; text-decoration: none; 
+            font-weight: bold; border-radius: 50px; display: inline-block; margin-top: 20px;
+        }
+
+        /* --- Footer & Map --- */
+        footer { padding: 50px 10%; background: #050505; border-top: 1px solid #222; }
+        .map-space { height: 300px; background: #1a1a1a; margin-top: 30px; display: flex; align-items: center; justify-content: center; }
+
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            nav .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="navbar">
+        <a href="#" class="logo">K.T.T.H.M</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#pastor">Leadership</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#giving">Giving</a></li>
+            <li><a href="#location">Location</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Know The Time</h1>
+        <p>HARVESTERS MINISTRY</p>
+        <div style="font-size: 0.9rem; max-width: 600px;">"Behold, I say unto you, Lift up your eyes, and look on the fields; for they are white already to harvest."</div>
+    </section>
+
+    <div class="devotional-bar">
+        <i class="fas fa-bible"></i> TODAY'S SCRIPTURE: <span id="daily-verse">Ecclesiastes 3:1 - "To everything there is a season, and a time to every purpose under heaven."</span>
+    </div>
+
+    <section id="about" class="grid-2">
+        <div class="img-box">
+            <img1000&auto=format&fit=crop" alt="Church Building">
+        </div>
+        <div>
+            <h2>About Our Ministry</h2>
+            <p>Know the Time Harvesters Ministry is a prophetic and evangelical movement dedicated to awakening the body of Christ to the urgency of the hour. We believe in the power of the Holy Spirit to transform lives and prepare a remnant for the Great Harvest.</p>
+        </div>
+    </section>
+
+    <section id="pastor" class="grid-2" style="background: #0f0f0f;">
+        <div>
+            <h2>The Visionary</h2>
+            <p>Our Pastor is a servant of God called to equip the saints through the teaching of the Word and the demonstration of Power. With a heart for the broken and a vision for global revival, the ministry has flourished under this apostolic grace.</p>
+        </div>
+        <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000&auto=format&fit=crop" alt="The Pastor">
+        </div>
+    </section>
+
+    <section id="programs">
+        <h2 style="text-align:center">Ministry Wings</h2>
+        <div class="program-container">
+            <div class="card">
+                <i class="fas fa-users-rays"></i>
+                <h3>Youth Program</h3>
+                <p>The "Ignite Generation" focuses on purpose, career, and spiritual fire for the young adults.</p>
+                <div class="img-box" style="margin-top:15px;"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=600&auto=format&fit=crop" alt="Youth"></div>
+            </div>
+            <div class="card">
+                <i class="fas fa-hands-praying"></i>
+                <h3>Intercessors</h3>
+                <p>The engine room of the church. Standing in the gap for the nation and the ministry.</p>
+                <div class="img-box" style="margin-top:15px;"><img src="https://images.unsplash.com/photo-1445633814783-60ca73705092?q=80&w=600&auto=format&fit=crop" alt="Prayer"></div>
+            </div>
+            <div class="card">
+                <i class="fas fa-child"></i>
+                <h3>Sunday School</h3>
+                <p>Nurturing the little harvesters in the way of the Lord with wisdom and joy.</p>
+                <div class="img-box" style="margin-top:15px;"><img src="https://images.unsplash.com/photo-1484662020986-75935d2ebc66?q=80&w=600&auto=format&fit=crop" alt="Children"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="plans" style="background: #111;">
+        <h2 style="text-align:center">Church Weekly Plans</h2>
+        <div class="program-container">
+            <div class="card">
+                <h3>Sunday Service</h3>
+                <p>8:00 AM - 11:30 AM</p>
+                <hr style="border-color: #333; margin: 10px 0;">
+                <p>A time of Celebration and Word.</p>
+            </div>
+            <div class="card">
+                <h3>Bible Study</h3>
+                <p>Tuesdays @ 5:00 PM</p>
+                <hr style="border-color: #333; margin: 10px 0;">
+                <p>Diving deep into the Mysteries of Time.</p>
+            </div>
+            <div class="card">
+                <h3>Deliverance Hour</h3>
+                <p>Fridays @ 6:00 PM</p>
+                <hr style="border-color: #333; margin: 10px 0;">
+                <p>Breaking chains and restoring souls.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="giving">
+        <div class="giving">
+            <h2>Financial Partnership</h2>
+            <p>Support the work of the Ministry. Your seeds help us reach the unreached.</p>
+            <div class="program-container">
+                <div>
+                    <h4>Bank Transfer</h4>
+                    <p>Bank Name: [Your Church Bank]<br>Acc: 0000000000</p>
+                </div>
+                <div>
+                    <h4>Mobile Money</h4>
+                    <p>Merchant ID: 123456</p>
+                </div>
+            </div>
+            <a href="#" class="btn">Give Online Now</a>
+        </div>
+    </section>
+
+    <section id="location">
+        <h2 style="text-align:center">Visit Us</h2>
+        <p style="text-align:center">Join us at our headquarters for a physical experience of God's presence.</p>
+        <div class="map-space">
+            <p><i class="fas fa-location-dot"></i> 123 Harvest Street, Grace City, Redemption State.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+            <div>
+                <h3 class="logo">K.T.T.H.M</h3>
+                <p>Redeeming the time for the days are evil.</p>
+            </div>
+            <div>
+                <h4>Contact Us</h4>
+                <p>Email: contact@ktthm.org</p>
+                <p>Phone: +123 456 7890</p>
+            </div>
+            <div class="social-links">
+                <a href="#" style="color:var(--gold); margin-right:15px; font-size:1.5rem;"><i class="fab fa-facebook"></i></a>
+                <a href="#" style="color:var(--gold); margin-right:15px; font-size:1.5rem;"><i class="fab fa-youtube"></i></a>
+                <a href="#" style="color:var(--gold); font-size:1.5rem;"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:50px; font-size:0.7rem; opacity:0.5;">&copy; 2026 Know the Time Harvesters Ministry. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.onscroll = function() {
+            var nav = document.getElementById('navbar');
+            if (window.pageYOffset > 100) {
+                nav.classList.add('sticky');
+            } else {
+                nav.classList.remove('sticky');
+            }
+        };
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Daily Scripture Rotation (Example)
+        const verses = [
+            "Ecclesiastes 3:1 - To everything there is a season...",
+            "John 4:35 - Lift up your eyes and look on the fields...",
+            "Matthew 9:37 - The harvest truly is plenteous, but the laborers are few.",
+            "Ephesians 5:16 - Redeeming the time, because the days are evil."
+        ];
+        
+        let i = 0;
+        setInterval(() => {
+            document.getElementById('daily-verse').innerText = verses[i];
+            i = (i + 1) % verses.length;
+        }, 10000); // Changes every 10 seconds
+    </script>
+</body>
+</html>
